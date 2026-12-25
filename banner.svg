@@ -7,7 +7,7 @@
   </defs>
   <rect width="900" height="220" rx="16" fill="url(#bg)"/>
   <g fill="#ffffff" font-family="Georgia, serif">
-    <text x="56" y="92" font-size="44">Yasaman</text>
+    <text x="56" y="92" font-size="44">Hi, I'm Yasaman</text>
     <text x="56" y="136" font-size="20">Second-year Software Engineering student</text>
     <text x="56" y="170" font-size="17" fill="#e3c6e8">Moving toward machine learning · Tampere, Finland</text>
   </g>
